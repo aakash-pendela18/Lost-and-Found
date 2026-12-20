@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 315">
+ <defs>
+  <pattern id="windows" width="28" height="28" patternUnits="userSpaceOnUse">
+    <rect width="28" height="28" fill="#eadbb1"/><path d="M4 3H23V19H4Z" fill="#315755"/>
+    <path d="M5 4H22L5 14Z" fill="#527c74"/><path d="M13 3V19" stroke="#fbedd0" stroke-width="2"/>
+    <path d="M0 21H28" stroke="#c89964" stroke-width="3"/>
+  </pattern>
+  <pattern id="bricks" width="16" height="8" patternUnits="userSpaceOnUse">
+   <rect width="16" height="8" fill="#c77d4a"/><path d="M0 0H16M0 4H16M6 0V4M14 4V8" stroke="#a35339" stroke-width=".7"/>
+  </pattern>
+  <g id="tree"><path d="M0 0C-32 3-47-22-32-42Q-24-71 0-69Q28-64 33-42C55-9 26 4 0 0" fill="#6ca081"/><path d="M0 24V-48M0-13L-17-30M0-24L15-40" stroke="#174d3e" stroke-width="4" stroke-linecap="round"/></g>
+  <g id="pine"><path d="M0 0Q-33-6-10-81Q0-110 10-81Q32-8 0 0" fill="#9aa96d"/><path d="M0 14V-64" stroke="#32584a" stroke-width="3"/></g>
+ </defs>
+ <circle cx="397" cy="98" r="76" fill="#edb252"/>
+ <g fill="none" stroke="#cfdbc0" stroke-linecap="round" stroke-width="2">
+  <path d="M40 66h63m11 0h32M93 53h31m157 4h68m11 0h12m47 49h93m-76-11h49"/>
+  <path d="M136 21q10-1 14 7 3-10 14-11m27 32q8-2 12 4 3-6 11-8m60-18q10 0 14 7 4-9 13-9"/>
+ </g>
+ <path d="M0 151Q52 112 108 159T243 149 409 143 540 128V309H0Z" fill="#477460"/>
+ <path d="M0 190Q48 137 110 172T275 160 457 171 540 158V290H0Z" fill="#699073"/>
+ <path d="M0 256H540V315H0Z" fill="#92a564"/>
+ <path d="M35 156H494V259H35Z" fill="url(#windows)"/>
+ <path d="M29 154H502M29 250H502" stroke="#f5ebcd" stroke-width="8"/>
+ <path d="M63 129H433V257H63Z" fill="url(#windows)"/>
+ <path d="M63 129H117V257H63ZM391 129H441V257H391Z" fill="url(#bricks)"/>
+ <path d="M58 129H448M56 215H447M56 245H447" stroke="#f2d39a" stroke-width="8"/>
+ <path d="M168 110H347V260H168Z" fill="#d59662"/><path d="M182 115H333V260H182Z" fill="url(#windows)"/>
+ <path d="M210 89H305V258H210Z" fill="url(#bricks)"/><path d="M222 118H293V257H222Z" fill="#284943"/>
+ <path d="M231 120V245M249 120V245M267 120V245M285 120V245" stroke="#51786c" stroke-width="10"/>
+ <path d="M206 88H309M163 111H352M179 207H335" stroke="#ffebc2" stroke-width="7"/>
+ <path d="M198 210H211V260H198ZM304 210H317V260H304Z" fill="#ffe9bf"/>
+ <path d="M191 261H325M185 266H331M181 271H335" stroke="#edd8ae" stroke-width="5"/>
+ <text x="257" y="105" font-family="Georgia,serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#fff0cf">VIT-AP</text>
+ <path d="M183 274H333L418 315H98Z" fill="#e2c193"/>
+ <use href="#pine" x="131" y="242"/><use href="#pine" x="384" y="242"/>
+ <use href="#tree" x="80" y="236"/><use href="#tree" x="453" y="236"/>
+ <use href="#pine" x="34" y="249"/><use href="#pine" x="510" y="251"/>
+ <path d="M0 236Q17 199 41 238Q71 211 94 255Q135 227 152 263Q183 245 189 275H0ZM339 267Q355 231 377 257Q392 222 419 244Q461 220 472 246Q496 206 540 231V279H339Z" fill="#285c45"/>
+ <path d="M0 252Q22 230 48 259Q64 239 100 269Q118 252 160 279L72 315H0ZM387 290Q409 251 453 274Q486 237 540 257V315H450Z" fill="#437454"/>
+ <path d="M0 282Q26 256 56 289Q86 274 115 300L83 315H0ZM440 315Q460 275 482 287Q510 260 540 275V315Z" fill="#173f34"/>
+</svg>

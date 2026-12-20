@@ -1,0 +1,88 @@
+<svg  xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="lf-navy" x2=".85" y2="1"><stop stop-color="#537ba0"/><stop offset=".6" stop-color="#295177"/><stop offset="1" stop-color="#17314e"/></linearGradient>
+      <linearGradient id="lf-tan" x2="1" y2=".8"><stop stop-color="#ffd282"/><stop offset="1" stop-color="#ae6431"/></linearGradient>
+      <linearGradient id="lf-gold" x2="1" y2=".5"><stop stop-color="#ffda78"/><stop offset=".55" stop-color="#f8b53e"/><stop offset="1" stop-color="#cb7e21"/></linearGradient>
+      <linearGradient id="lf-black" x2=".6" y2="1"><stop stop-color="#60706a"/><stop offset="1" stop-color="#1e2a2d"/></linearGradient>
+      <linearGradient id="lf-metal"><stop stop-color="#8e9e9a"/><stop offset=".35" stop-color="#f7fcf1"/><stop offset="1" stop-color="#8e9e9a"/></linearGradient>
+      <linearGradient id="lf-jade"><stop stop-color="#377a70"/><stop offset=".25" stop-color="#68afa1"/><stop offset="1" stop-color="#175549"/></linearGradient>
+      <pattern id="lf-keys" width="10" height="9" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="8" height="6" fill="#c9d6d5" rx="1.5"/><path d="M4 4h2" stroke="#465767"/></pattern>
+      <pattern id="lf-noise" width="85" height="73" patternUnits="userSpaceOnUse">
+        <filter id="lf-dust" x="0%" y="0%" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".62" numOctaves="3" stitchTiles="stitch"/></filter>
+        <rect width="85" height="73" filter="url(#lf-dust)" opacity=".7"/>
+      </pattern>
+      <symbol id="lf-bag" viewBox="0 0 150 120">
+        <ellipse cx="77" cy="111" rx="44" ry="5" fill="#314258" opacity=".16"/>
+        <g transform="rotate(7 75 63)" stroke-linejoin="round">
+          <path d="M56 29Q65 -2 88 32M49 41Q12 78 38 99M91 27Q136 43 111 95" stroke="#1c3549" stroke-width="8" fill="none"/>
+          <path d="M31 92L35 51Q39 13 75 14Q112 15 115 52L120 94Q118 107 102 107H46Q31 107 31 92" fill="url(#lf-navy)" stroke="#1d3650" stroke-width="2"/>
+          <path d="M96 21Q109 34 107 63L109 104M38 67Q33 30 62 20" fill="none" stroke="#182d3e" stroke-width="3"/>
+          <path d="M42 58Q41 21 72 22Q101 22 101 58" fill="none" stroke="#88a7c0" stroke-width="1.5"/>
+          <path d="M40 58Q39 24 69 20Q101 19 104 54" fill="none" stroke="#102831" stroke-width="1.6"/>
+          <path d="M100 44v10" stroke="#ebb559" stroke-linecap="round" stroke-width="3"/>
+          <path d="M30 92L119 91V99Q118 109 108 109H41Q29 109 30 92" fill="url(#lf-tan)" stroke="#785137"/>
+          <path d="M31 97L116 96" stroke="#ffda98" stroke-dasharray="3 2"/>
+          <rect x="39" y="59" width="63" height="39" rx="9" fill="#192e47"/>
+          <rect x="37" y="56" width="63" height="39" rx="9" fill="url(#lf-navy)" stroke="#7196ad"/>
+          <path d="M39 66H98" stroke="#0e2638" stroke-width="3"/><path d="M47 68l-3 9" stroke="#f0bd6f" stroke-width="3"/>
+          <rect x="60" y="33" width="17" height="17" rx="3" fill="url(#lf-tan)" transform="rotate(45 68 41)"/>
+          <path d="M66 38v7m5-7v7" stroke="#804515" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M107 64l12-2 1 25-13 3z" fill="#284763" stroke="#557b99"/>
+        </g>
+      </symbol>
+      <symbol id="lf-audio" viewBox="0 0 150 120">
+        <ellipse cx="81" cy="110" rx="41" ry="4" fill="#683f1d" opacity=".13"/>
+        <g transform="rotate(-14 75 62)" stroke-linecap="round">
+          <path d="M27 77Q12 13 74 11Q130 12 123 78" stroke="#664721" stroke-width="12" fill="none"/>
+          <path d="M26 73Q11 10 74 9Q132 10 123 72" stroke="url(#lf-gold)" stroke-width="10" fill="none"/>
+          <path d="M32 29C54 -1 106 7 118 34" fill="none" stroke="#ffe19a" stroke-width="3"/>
+          <path d="M25 51L27 74M124 51L122 74" stroke="url(#lf-metal)" stroke-width="7"/>
+          <g transform="rotate(-15 43 82)">
+            <rect x="26" y="56" width="29" height="50" rx="14" fill="#774722"/>
+            <rect x="39" y="55" width="21" height="52" rx="10" fill="url(#lf-black)"/>
+            <rect x="20" y="56" width="24" height="47" rx="11" fill="url(#lf-gold)" stroke="#af6e1f"/>
+            <path d="M26 64V92" stroke="#ffe299" stroke-width="3"/>
+          </g>
+          <g transform="rotate(15 109 84)">
+            <rect x="90" y="55" width="24" height="52" rx="11" fill="url(#lf-black)"/>
+            <rect x="103" y="56" width="27" height="49" rx="13" fill="url(#lf-gold)" stroke="#af6e1f"/>
+            <ellipse cx="119" cy="80" rx="12" ry="20" fill="#e29b2a" stroke="#ffdb77" stroke-width="2"/>
+            <path d="M117 77v7m4-11v14m4-9v4" stroke="#ffe8aa" stroke-width="1.8"/>
+          </g>
+        </g>
+      </symbol>
+      <symbol id="lf-calc" viewBox="0 0 150 120">
+        <ellipse cx="72" cy="111" rx="35" ry="4" opacity=".14" fill="#333a39"/>
+        <g transform="rotate(12 75 60)">
+          <rect x="44" y="8" width="64" height="107" rx="8" fill="#172a2a"/>
+          <rect x="42" y="4" width="64" height="107" rx="8" fill="url(#lf-black)" stroke="#203134" stroke-width="1.5"/>
+          <rect x="49" y="12" width="50" height="20" rx="3" fill="#a8bbaa" stroke="#243633" stroke-width="1.8"/>
+          <path d="M50 13H96L53 24Z" fill="#ffffff" opacity=".23"/>
+          <text x="94" y="27" text-anchor="end" style="font:700 10px monospace" fill="#23392d">3.14159</text>
+          <rect x="49" y="37" width="13" height="5" rx="2" fill="#78b2be"/><rect x="86" y="37" width="13" height="5" rx="2" fill="#e79e55"/>
+          <path d="M51 48h9m29 0h9" stroke="#8c9b9e" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="74" cy="44" r="8" fill="#a7b3b6" stroke="#192d32"/><circle cx="74" cy="44" r="4" fill="#435356"/>
+          <rect x="49" y="54" width="51" height="51" fill="url(#lf-keys)"/>
+          <rect x="91" y="91" width="8" height="14" rx="2" fill="#ec905c"/>
+        </g>
+      </symbol>
+      <symbol id="lf-bottle" viewBox="0 0 150 120">
+        <ellipse cx="76" cy="111" rx="28" ry="4" fill="#383623" opacity=".14"/>
+        <g transform="rotate(-9 75 60)">
+          <path d="M60 15C61 -1 98 -1 96 25" stroke="#274e40" stroke-width="4" fill="none"/>
+          <path d="M61 24V31Q51 37 51 44V101Q51 111 62 111H88Q98 111 98 101V44Q98 37 89 31V24Z" fill="url(#lf-jade)" stroke="#295446" stroke-width="1.5"/>
+          <rect x="58" y="12" width="34" height="17" rx="5" fill="#2a4743"/>
+          <rect x="59" y="23" width="32" height="7" rx="2" fill="url(#lf-metal)"/>
+          <path d="M52 101Q75 105 97 101V107Q75 112 53 107Z" fill="url(#lf-metal)"/>
+          <path d="M60 41V92" stroke="#b1ebda" stroke-width="4" stroke-linecap="round" opacity=".4"/>
+          <path d="M71 68L78 57L86 70L68 70L73 62L79 70" stroke="#f7f0d2" fill="none" stroke-width="2"/>
+        </g>
+      </symbol>
+      <symbol id="lf-note" viewBox="0 0 150 120">
+        <g transform="rotate(-10 75 60)"><rect x="39" y="13" width="75" height="98" rx="6" fill="#87533b"/>
+        <rect x="40" y="10" width="73" height="97" rx="6" fill="#fff5dc" stroke="#b38868"/>
+        <rect x="37" y="6" width="75" height="98" rx="6" fill="#d37f55"/><path d="M47 6V104M98 6V104" stroke="#874323" stroke-width="3"/>
+        <rect x="57" y="25" width="34" height="22" rx="3" fill="#f7e4c2"/><path d="M61 33H87M61 39H78" stroke="#a6785e" stroke-width="2"/></g>
+      </symbol>
+    </defs>
+  </svg>

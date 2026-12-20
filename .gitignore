@@ -1,0 +1,14 @@
+target/
+*.war
+*.class
+*.log
+*.properties
+.env*
+*.pem
+*.key
+*.p12
+.DS_Store
+.idea/
+.settings/
+.classpath
+.project

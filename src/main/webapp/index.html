@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lost and Found · VIT-AP University</title>
+  <meta name="author" content="Aakash P">
+  <link rel="icon" href="assets/pin.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/theme.js"></script>
+  <script src="assets/home.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="./"><img src="assets/pin.svg" alt="" width="36" height="40"><span>Lost <i>and</i> Found</span></a>
+      <nav aria-label="Main">
+        <a href="./" aria-current="page">Home</a><a href="#board">Campus board</a><a href="#guide">How it works</a>
+      </nav>
+      <div class="tools">
+        <button class="round theme" aria-label="Switch theme"><svg class="icon"><use href="assets/icons.svg#moon"/></svg></button>
+        <a class="button primary" href="admin.html"><svg class="icon"><use href="assets/icons.svg#shield"/></svg>Admin login</a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap intro">
+        <div class="headline">
+          <div class="eyebrow"><svg class="icon"><use href="assets/icons.svg#campus"/></svg> VIT-AP University</div>
+          <h1>Lost something?<br><em>Let’s find it.<svg viewBox="0 0 300 18" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14Q126 -7 295 8Q301 12 291 12Q157 5 4 17Z"/></svg></em></h1>
+          <p>See what’s been found around campus, or help a fellow student get their belongings back.</p>
+          <div class="choices">
+            <a class="button primary" href="#board" data-show="Found"><svg class="icon"><use href="assets/icons.svg#search"/></svg>I lost something</a>
+            <a class="button secondary" href="#board" data-show="Lost"><svg class="icon"><use href="assets/icons.svg#hand"/></svg>I found something</a>
+          </div>
+        </div>
+        <div class="noticeboard" aria-label="Pinned sample reports">
+          <button class="paper" data-item="1" aria-label="Lost backpack at AB1">
+            <span class="photo bag"><svg aria-hidden="true"><use href="assets/items.svg#lf-bag"/></svg></span>
+            <span class="stamp">Lost</span><b>Blue backpack</b><small>AB1 · 6 Jan</small>
+          </button>
+          <button class="paper" data-item="2" aria-label="Found headphones at Central Library">
+            <span class="photo audio"><svg aria-hidden="true"><use href="assets/items.svg#lf-audio"/></svg></span>
+            <span class="stamp">Found</span><b>Headphones</b><small>Central Library · 6 Jan</small>
+          </button>
+          <svg class="flight" viewBox="0 0 168 64" fill="none" aria-hidden="true">
+            <path d="M4 47Q36 13 65 22C108 38 47 58 61 29Q72 8 127 21" stroke="#fff1cf" stroke-width="2.5" stroke-dasharray="5 5"/>
+            <path d="M119 13 166 5 137 36l-3-13Z" fill="#fcf3d9"/><path d="m134 23 32-18-25 21 2 6" fill="#d4c49b"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+    <section id="board" class="wrap block">
+      <div class="section-head">
+        <div><h2>Campus board</h2><p class="sub">Sample reports from around VIT-AP</p></div>
+        <div class="controls">
+          <div class="tabs" role="group" aria-label="Report type">
+            <button aria-pressed="true" data-filter="All">All items</button>
+            <button aria-pressed="false" data-filter="Lost">Lost</button>
+            <button aria-pressed="false" data-filter="Found">Found</button>
+          </div>
+          <label class="places"><svg class="icon"><use href="assets/icons.svg#pin"/></svg>
+            <select id="place" aria-label="Campus location"><option value="">All locations</option></select>
+            <svg class="icon"><use href="assets/icons.svg#down"/></svg>
+          </label>
+        </div>
+      </div>
+      <p id="hint" class="message" hidden></p>
+      <div id="results" class="cards" aria-live="polite">Loading the campus board…</div>
+      <button id="more" class="more" hidden>Show all reports <svg class="icon"><use href="assets/icons.svg#down"/></svg></button>
+    </section>
+    <section id="guide" class="guide">
+      <div class="wrap block">
+        <h2>How it works</h2>
+        <div class="steps">
+          <article><span>01</span><h3>Check the board</h3><p>Lost an item? Look through found items. Found something? Check the lost list for a match.</p></article>
+          <article><span>02</span><h3>Verify a detail</h3><p>Keep a unique detail private. Ask campus staff to check it with the person claiming the item.</p></article>
+          <article><span>03</span><h3>Return it safely</h3><p>Arrange the handover with campus staff in a staffed location. Never post ID numbers or phone numbers.</p></article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap foot"><span>VIT-AP University · Student project</span><span>Created by <strong>Aakash P</strong></span></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <button class="round close" aria-label="Close details"><svg class="icon"><use href="assets/icons.svg#close"/></svg></button>
+    <div id="detail-body"></div>
+  </dialog>
+  <template id="item-card">
+    <button class="item">
+      <span class="photo"><svg aria-hidden="true"><use/></svg><span class="tag"></span></span>
+      <span class="info"><b></b><span class="meta"><svg class="icon"><use href="assets/icons.svg#pin"/></svg><span></span></span>
+      <svg class="icon arrow"><use href="assets/icons.svg#arrow"/></svg></span>
+    </button>
+  </template>
+</body>
+</html>

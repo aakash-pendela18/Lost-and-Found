@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Aakash P">
+  <title>Admin login · Lost and Found · VIT-AP University</title>
+  <link rel="icon" href="assets/pin.svg">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/theme.js"></script>
+  <script src="assets/admin.js" defer></script>
+</head>
+<body class="admin-page">
+  <header>
+    <div class="wrap topbar">
+      <a class="brand" href="./"><img src="assets/pin.svg" alt="" width="36" height="40"><span>Lost <i>and</i> Found</span></a>
+      <div class="tools">
+        <button class="round theme" aria-label="Switch theme"><svg class="icon"><use href="assets/icons.svg#moon"/></svg></button>
+        <a class="back" href="./"><svg class="icon"><use href="assets/icons.svg#back"/></svg>Back to home</a>
+      </div>
+    </div>
+  </header>
+  <main class="admin-area">
+    <div class="login-panel">
+      <aside>
+        <div class="eyebrow"><svg class="icon"><use href="assets/icons.svg#campus"/></svg> VIT-AP University</div>
+        <h2>Every item has<br><em>a story.</em></h2>
+        <p>Help it find its way back to the right student.</p>
+        <img src="assets/campus.svg" alt="" width="540" height="315">
+      </aside>
+      <section class="login">
+        <div class="shield"><svg class="icon"><use href="assets/icons.svg#shield"/></svg></div>
+        <div id="signed-out">
+          <h1>Admin login</h1>
+          <p class="sub">For authorised VIT-AP administrators.</p>
+          <form method="post" action="api/admin" id="login">
+            <label for="email">University email</label>
+            <div class="input"><svg class="icon"><use href="assets/icons.svg#mail"/></svg>
+              <input id="email" name="email" type="email" autocomplete="username" maxlength="254" placeholder="name@vitap.ac.in" required>
+            </div>
+            <label for="password">Password</label>
+            <div class="input"><svg class="icon"><use href="assets/icons.svg#lock"/></svg>
+              <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Enter your password" required maxlength="128">
+              <button type="button" id="reveal" aria-label="Show password"><svg class="icon"><use href="assets/icons.svg#eye"/></svg></button>
+            </div>
+            <button class="button primary" id="submit" disabled>Sign in <svg class="icon"><use href="assets/icons.svg#arrow"/></svg></button>
+          </form>
+        </div>
+        <div id="signed-in" hidden>
+          <h1>Signed in</h1><p class="sub">Your admin session is active.</p><p id="account"></p>
+          <a class="button primary" href="./#board">View campus board <svg class="icon"><use href="assets/icons.svg#arrow"/></svg></a>
+          <button class="button secondary" id="logout">Sign out</button>
+        </div>
+        <p id="status" role="alert" hidden></p>
+        <button class="back" id="retry" hidden>Try again</button>
+        <noscript>Enable JavaScript to sign in.</noscript>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap foot"><span>VIT-AP University · Student project</span><span>Created by <strong>Aakash P</strong></span></div></footer>
+</body>
+</html>

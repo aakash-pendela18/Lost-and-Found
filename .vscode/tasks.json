@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Lost and Found WAR",
+      "type": "shell",
+      "command": "mvn clean package",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": []
+    },
+    {
+      "label": "Set up local MySQL and admin",
+      "type": "shell",
+      "command": "java -cp 'target/lost-and-found/WEB-INF/classes:target/lost-and-found/WEB-INF/lib/*' tools/Setup.java",
+      "windows": { "command": "java -cp \"target/lost-and-found/WEB-INF/classes;target/lost-and-found/WEB-INF/lib/*\" tools/Setup.java" },
+      "dependsOn": "Build Lost and Found WAR",
+      "presentation": { "focus": true, "reveal": "always" },
+      "problemMatcher": []
+    }
+  ]
+}
